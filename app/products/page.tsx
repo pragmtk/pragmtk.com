@@ -1,5 +1,4 @@
-import BudjLogo from '@/components/BudjLogo'
-import IPhoneFrame from '@/components/IPhoneFrame'
+import Image from 'next/image'
 import { pageMetadata } from '@/lib/metadata'
 import { sectionLabel } from '@/lib/styles'
 import Link from "next/link";
@@ -73,14 +72,17 @@ export default function ProductsPage() {
             </p>
           </div>
 
-          <div className="relative isolate justify-self-center md:mr-6">
+          <div className="relative isolate w-full max-w-[460px] justify-self-center">
             <div aria-hidden className="absolute top-1/4 -left-10 -z-10 mobile:left-0 size-56 rounded-full bg-budj-cyan/20 blur-3xl" />
             <div aria-hidden className="absolute -right-10 bottom-1/4 -z-10 mobile:right-0 size-56 rounded-full bg-budj-accent/15 blur-3xl" />
-            <IPhoneFrame>
-              <div className="flex size-full items-center justify-center bg-radial-[at_50%_45%] from-budj-cyan/10 to-transparent to-70%">
-                <BudjLogo className="w-24" />
-              </div>
-            </IPhoneFrame>
+            <Image
+              src="/products/budj.webp"
+              alt="budj on several iPhones: a rule splitting an incoming payment into GST, tax and bills, transfers waiting for approval, and a notification that a rule has run"
+              width={920}
+              height={915}
+              priority
+              className="h-auto w-full"
+            />
           </div>
         </header>
 
