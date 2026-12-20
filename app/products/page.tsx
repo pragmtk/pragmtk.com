@@ -76,10 +76,10 @@ export default function ProductsPage() {
             <div aria-hidden className="absolute top-1/4 -left-10 -z-10 mobile:left-0 size-56 rounded-full bg-budj-cyan/20 blur-3xl" />
             <div aria-hidden className="absolute -right-10 bottom-1/4 -z-10 mobile:right-0 size-56 rounded-full bg-budj-accent/15 blur-3xl" />
             <Image
-              src="/products/budj.png"
-              alt="budj on iPhone, showing a rule that splits an incoming payment into GST, tax and bills"
-              width={1801}
-              height={1741}
+              src="/products/budj.webp"
+              alt="budj on several iPhones: a rule splitting an incoming payment into GST, tax and bills, transfers waiting for approval, and a notification that a rule has run"
+              width={920}
+              height={915}
               priority
               className="h-auto w-full"
             />
